@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>คาถาพุทธบารมี โดย Donnawat</title>
+<style>
+body{
+  font-family: Arial, "Noto Sans Thai", sans-serif;
+  background:#fff7ec;
+  color:#3b2a1a;
+  margin:0;
+  padding:18px;
+}
+.container{max-width:900px;margin:auto}
+h1{color:#6a3f12;text-align:center}
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:16px;
+  margin:12px 0;
+  box-shadow:0 4px 12px rgba(0,0,0,.1)
+}
+.donate{
+  font-weight:bold;
+  color:#7a3f0f;
+  margin-top:8px;
+}
+.footer{text-align:center;margin-top:24px;color:#6a4a33}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h1>คาถาพุทธบารมี โดย Donnawat</h1>
+
+  <div class="card">
+    <p>
+      เว็บไซต์นี้จัดทำขึ้นเพื่อเผยแพร่คาถา บทสวด
+      และแนวทางเสริมพลังใจสายพุทธ  
+      มิใช่การรับประกันผลลัพธ์ใด ๆ โปรดใช้วิจารณญาณ
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>คาถาเรียกเงิน “พุทธะ มหาโชค”</h3>
+    <p>
+      พุทธะ มหาโชคา<br>
+      ธัมมา มหาลาภา<br>
+      สังฆา มหาบุญญา
+    </p>
+    <p>สวด 3 หรือ 9 จบ ตั้งจิตให้เงินทองคล่องตัว</p>
+    <div class="donate">
+      สนับสนุนผู้เรียบเรียง: PromptPay 087-865-9505
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>คาถาเมตตามหานิยม</h3>
+    <p>
+      เมตตัญจะ สัพพะโลเก<br>
+      สุขิตา โหนตุ
+    </p>
+    <p>สวดก่อนออกจากบ้าน เสริมเมตตาในการพบปะผู้คน</p>
+    <div class="donate">
+      สนับสนุนผู้เรียบเรียง: PromptPay 087-865-9505
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>ร่วมสนับสนุนตามศรัทธา</h3>
+    <p>
+      หากเนื้อหานี้ช่วยให้คุณมีกำลังใจ  
+      สามารถร่วมสนับสนุนเพื่อเผยแพร่สิ่งดี ๆ ต่อไป
+    </p>
+    <div class="donate">
+      PromptPay: 087-865-9505
+    </div>
+  </div>
+
+  <div class="footer">
+    © Donnawat – ขอให้ทุกท่านพบความสว่างและความสงบใจ
+  </div>
+</div>
+</body>
+</html>
